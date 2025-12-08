@@ -1,0 +1,7 @@
+__pycache__/
+data.csv
+fade.csv
+fade_cut.csv
+fade_inkle.csv
+
+calculate.py

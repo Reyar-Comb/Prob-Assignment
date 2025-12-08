@@ -1,6 +1,6 @@
 import time
 import csv
-
+import draw
 TARGET_BPM = 126
 DATA_COUNTS = 50
 
@@ -39,4 +39,5 @@ if  __name__ == "__main__":
         for error in errors:
             writer.writerow([f"{error:.3f}"])
     print("Errors saved to data.csv")
+    draw.draw(errors)
 
